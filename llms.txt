@@ -29,6 +29,14 @@ Each tool below is included in every membership, except B4 Quantum.
 - [B4 CoPilot Pro](https://b4signals.com/products/b4-copilot-pro.html): One execution engine for every compatible signal source. Connect B4, third-party or your own indicators through the B4 Signal API, confirm them with order flow, and let CoPilot Pro carry out your rules inside NinjaTrader® 8. Available now (B4 CoPilot Pro V4).
 - [B4 Quantum](https://b4signals.com/products/b4-quantum.html): An AI research lab that writes, tests and checks trading ideas overnight. Coming soon; not for sale yet; no price yet.
 
+
+## Guides
+
+- [Order flow tools for NinjaTrader 8: tape, DOM, footprint, volume profile and CVD](https://b4signals.com/guides/order-flow-tools-ninjatrader-8.html): B4 Signals has two order flow tools for NinjaTrader 8.
+- [Ichimoku indicator for NinjaTrader 8: patterns, trend structure and trade management](https://b4signals.com/guides/ichimoku-indicator-ninjatrader-8.html): B4 Ichimoku puts the whole B4 Ichimoku method on one NinjaTrader 8 chart: Ichimoku P and Y patterns with Chikou Span analysis, a Trade Manager panel with entry, stop and two targets for each pattern, KISS Pro, B4 Wave and B4 Shoyu.
+- [Squeeze and momentum indicator for NinjaTrader 8](https://b4signals.com/guides/squeeze-momentum-indicator-ninjatrader-8.html): B4 Indicator Pro puts squeeze detection, MACD-based Bollinger Bands, a momentum histogram and the Trend Cloud in one NinjaTrader 8 panel, with zone levels for context.
+- [Automate your trading rules in NinjaTrader 8 with order flow confirmation](https://b4signals.com/guides/automate-strategy-ninjatrader-8.html): B4 CoPilot Pro is one execution engine for every compatible signal source.
+
 ## Memberships and help
 
 - [Memberships and prices](https://b4signals.com/#pricing): Monthly, Quarterly, Annual and One-Time plans, with the presale code.
